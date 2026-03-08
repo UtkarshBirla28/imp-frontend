@@ -109,7 +109,7 @@ export const defaultPromises = [
   },
   {
     id: "4",
-    text: "I will patient with you, i will wait for you",
+    text: "I will be patient with you, i will wait for you",
     completed: false,
   },
   {
@@ -120,7 +120,7 @@ export const defaultPromises = [
   { id: "6", text: "I will never bring anything from past", completed: false },
   {
     id: "7",
-    text: "We will have our own home where i will make a beautiful garden for you, full of flowers",
+    text: "We will have our own home where i will make a beautiful garden for you, which will be full of flowers",
     completed: false,
   },
 ];

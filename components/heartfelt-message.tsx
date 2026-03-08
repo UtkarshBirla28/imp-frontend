@@ -45,7 +45,7 @@ export function HeartfeltMessage({ onNext }: HeartfeltMessageProps) {
                         How Much You Mean to Me
                     </h1>
                     <p className="text-xs sm:text-base text-muted-foreground max-w-lg mx-auto">
-                        Choose the words that best express what's in my heart for you.
+                        Words which are special to me.
                     </p>
                 </div>
 
